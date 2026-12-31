@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>2027: One World, One Future</title>
+    <meta name="description" content="A New Year celebration of dreams, people, technology and humanity, for everyone, from every village and city." />
+    <meta property="og:title" content="2027: One World, One Future" />
+    <meta name="author" content="Surya Yadav" />
+    <meta property="og:description" content="Different backgrounds. Different dreams. One future. One humanity." />
+    <meta name="twitter:card" content="summary" />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#05060f" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      // Apply the saved theme before first paint to avoid a flash.
+      try {
+        if (JSON.parse(localStorage.getItem('btc27:theme')) === 'light') document.documentElement.dataset.theme = 'light'
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>2027: One World, One Future needs JavaScript to run. Happy New Year!</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
