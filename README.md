@@ -1,6 +1,8 @@
 # 2027: One World, One Future
 
 A New Year celebration of dreams, people, technology and humanity, by Surya Yadav.
+Live: https://one-world-2027.vercel.app
+
 React, TypeScript, Vite, React Router, Tailwind CSS, Framer Motion, Three.js and Canvas.
 
 ```
