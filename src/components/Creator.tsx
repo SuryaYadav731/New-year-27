@@ -1,4 +1,5 @@
 import { Link } from 'react-router'
+import portrait from '../assets/surya-yadav.webp'
 import { trackLight } from '../lib/hooks'
 import { Reveal } from './ui/Reveal'
 
@@ -22,11 +23,11 @@ export function Creator() {
         <Reveal><h2 id="creator-title" className="text-[clamp(1.3rem,2.6vw,2.1rem)] font-semibold leading-tight">THE PERSON BEHIND THIS EXPERIENCE</h2></Reveal>
         <Reveal className="mt-8 md:mt-12">
           <article onPointerMove={trackLight} className="glass lit grid overflow-hidden rounded-[32px] lg:grid-cols-[minmax(0,26rem)_1fr]">
-            <div aria-hidden className="relative grid min-h-[17rem] place-items-center overflow-hidden bg-[linear-gradient(150deg,#0b8fd0,#3340e0_55%,#7a2bd0)] text-white">
-              <svg viewBox="0 0 400 400" className="absolute h-[135%] w-[135%] opacity-70" fill="none" stroke="#fff">
+            <div className="relative grid min-h-[17rem] place-items-center overflow-hidden bg-[linear-gradient(150deg,#0b8fd0,#3340e0_55%,#7a2bd0)] text-white">
+              <svg aria-hidden viewBox="0 0 400 400" className="absolute h-[135%] w-[135%] opacity-70" fill="none" stroke="#fff">
                 {[110, 145, 182].map((r, i) => <g key={r} className="a-spin" style={{ animationDuration: `${24 + i * 14}s`, animationDirection: i % 2 ? 'reverse' : 'normal' }}><circle cx="200" cy="200" r={r} strokeOpacity=".4" strokeDasharray={i === 1 ? '3 11' : undefined} /><circle cx={200 + r} cy="200" r={7 - i} fill="#9ff1ff" stroke="none" /><circle cx={200 - r} cy="200" r="3" fill="#fff" stroke="none" /></g>)}
               </svg>
-              <span className="display relative text-[6.500rem] [font-weight:900]">SY</span>
+              <img src={portrait} alt="Surya Yadav" width={460} height={460} loading="lazy" decoding="async" className="relative size-[11.25rem] rounded-full border-4 border-white/90 object-cover shadow-[0_24px_60px_-12px_rgb(5_5_50/.7)] lg:size-[17rem]" />
             </div>
             <div className="relative p-6 sm:p-10 lg:p-12">
               <h3 className="display text-[clamp(2rem,5.4vw,4.600rem)]">SURYA YADAV</h3>
